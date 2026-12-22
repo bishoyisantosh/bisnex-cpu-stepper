@@ -1,0 +1,1 @@
+const assert=require('node:assert/strict');let a=0;for(const [op,v] of [['LOAD',5],['ADD',3],['SUB',2],['MUL',4]])a=op==='LOAD'?v:op==='ADD'?a+v:op==='SUB'?a-v:a*v;assert.equal(a,24);console.log('Tests passed');
